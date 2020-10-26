@@ -1,1 +1,2 @@
-Welcome to the LaTeX-Shortcuts wiki!
+Quick Matrix:
+![](https://torink2.github.io/SERVER/quickmatrix.png)
